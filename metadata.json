@@ -1,6 +1,0 @@
-{
-  "name": "Bilif — Personal Space",
-  "description": "Website personal bertema liquid glass dengan pemutar playlist Spotify, backsound ambient, efek suara klik variatif, panel admin, dan ekspor kode ZIP siap unduh.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
